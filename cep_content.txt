@@ -1,0 +1,581 @@
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+1/10 
+ 
+ 
+DEPARTMENT OF ELECTRONIC ENGINEERING  
+MEHRAN UNIVERSITY OF ENGINEERING AND 
+TECHNOLOGY, JAMSHORO   
+ 
+Complex Engineering Problem (CEP) Instructions 
+Subject: Artificial Intelligence in Edge Computing (ES-450) 
+Subject Teacher: Prof. Dr. Attiya Baqai 
+Batch: 22 ES -Sect I+II 
+Semester: 7th (08.12.2025 to 22.04.2026) 
+ 
+1. OBJECTIVE 
+ 
+Design and evaluate an Edge AI -based predictive maintenance system that classifies 
+machine health conditions using vibration signal data. 
+Students will: 
+• Work with real-world time-series dataset 
+• Build a full Edge AI pipeline (data → DSP → model → deployment) 
+Use enterprise edition features: AI labelling & Synthetic data generation. 
+• Train a custom model externally and import into Edge Impulse 
+• Analyze deployment constraints (RAM, Flash, latency, accuracy 
+ 
+2. PROBLEM STATEMENT 
+Industrial machines generate vibration signals that indicate their health condition.  You are required to 
+build an AI based Virtual Predictive Maintenance System that classifies machine states into: 
+• Normal Operation 
+• Misalignment 
+• Bearing Fault 
+• Imbalance 
+3. DATASET 
+Students must use a public vibration dataset such as: 
+• Case Western Reserve University Bearing Dataset 
+• Kaggle Vibration / Fault Detection Dataset 
+ 
+Required Format: 
+• CSV or .mat time-series format 
+ 
+
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+2/10 
+ 
+Important Notes: 
+• AI labeling must be performed on unlabeled datasets using Edge Impulse AI Labeling tool 
+• Dataset must be converted and structured properly before upload 
+ 
+4. TASK BREAKDOWN 
+Note: All students are hereby notified that their accounts have been created on Edge Impulse 
+using their official student email addresses. You are therefore required to use the “Enterprise 
+Edition” for solving and creating your CEP Assignment impulse.  
+ 
+ TASK 1: Data Upload (Edge Impulse) 
+Upload dataset into Edge Impulse: 
+✔ Create project 
+✔ Upload CSV files 
+✔ Label data into 4 classes 
+Required: 
+• Proper labeling 
+• Balanced dataset 
+ 
+TASK 2: AI Labeling 
+• Apply Edge Impulse AI-assisted labeling tools 
+• Label unlabelled datasets into 4 classes 
+• Manually verify AI-generated labels 
+• Ensure dataset balance across all classes 
+ 
+TASK 3: Synthetic Data Generation (Data Augmentation) 
+Students must use Edge Impulse time-series augmentation tools: 
+• Add noise / jitter 
+• Scaling and time shifting 
+• Generate synthetic variations of vibration signals 
+ 
+TASK 4: Create Impulse (DSP Configuration) 
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+3/10 
+ 
+Use the built-in DSP blocks: 
+• MFCC (Mel-Frequency Cepstral Coefficients) 
+Or  
+• MFE (Mel-Frequency Energy) 
+These blocks internally handle: 
+• Frequency transformation 
+• Energy extraction 
+• Feature compression 
+ 
+TASK 5: Feature Export 
+Export processed dataset from Edge Impulse: 
+• Training features 
+• Labels 
+This will be used for custom model training. 
+ 
+TASK 6: Custom Model Development (External - Colab) 
+Students must build their own model: 
+Model Requirements: 
+• Fully connected or small CNN 
+• ≤ 300 KB before quantization 
+• Compatible with edge deployment 
+Example architecture: 
+Dense(64) → ReLU   
+Dense(32) → ReLU   
+Dense(4) → Softmax 
+ 
+ TASK 7: Model Conversion 
+Convert model to Edge-compatible format: 
+Required: 
+• TensorFlow Lite (.tflite) 
+• FULL INT8 quantization 
+ 
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+4/10 
+ 
+ TASK 8: Model Import (BYOM) 
+Import model into Edge Impulse: 
+Must configure: 
+• Input type: Time series 
+• Output type: Classification 
+• Labels: 4 classes 
+ 
+ 
+TASK 9: Deployment Analysis (Enterprise Feature) 
+Evaluate model using Edge Impulse deployment tools: 
+Students must analyze: 
+Metrics: 
+• Flash memory usage 
+• RAM usage 
+• Inference latency 
+• Model accuracy 
+ 
+TASK 10: Comparative Study 
+Compare: 
+Model Type Performance 
+Edge Impulse built-in model Baseline 
+Custom imported model Proposed 
+ 
+ 5. DELIVERABLES 
+Students must submit all the required files on MS Teams: 
+1. Dataset Report 
+• Source 
+• Description 
+• Preprocessing steps 
+ 2. DSP Configuration Screenshot 
+ 3. Custom Model Code (Colab) 
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+5/10 
+ 
+ 4. .tflite Model File 
+ 5. Edge Impulse Project Link 
+ 6. Performance Report 
+Include: 
+• Accuracy 
+• Latency 
+• RAM usage 
+• Observations 
+ 
+ 6. LEARNING OUTCOMES 
+After completing this assignment, students will understand: 
+✔ Full Edge AI pipeline 
+✔ Time-series signal processing 
+✔ Model compression and quantization 
+✔ Deployment constraints on edge platforms 
+✔ Real-world predictive maintenance systems 
+ 
+ 7. IMPORTANT RULES 
+• No pre-trained models allowed 
+•  No image-based datasets 
+•  Must use INT8 quantized model for import 
+•  Model must be custom-built 
+ 
+ 8. BONUS (EXTRA CREDIT) 
+Students will get bonus marks if they: 
+• Reduce model size below 50 KB 
+• Achieve latency < 30 ms 
+• Improve accuracy above baseline Edge Impulse model 
+• Try multiple DSP configurations 
+ 
+ 
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+6/10 
+ 
+S.No CEP – Characteristics Mapping Justification PLO 
+1 Depth of knowledge 
+required 
+✔ Requires knowledge of ML and DL 
+models, data collection, 
+preprocessing, AI modelling with 
+resource constrains, optimisation 
+techniques, visualization and 
+analyses of performance matrices. 
+Google Collab, Python, public 
+datasets and Edge Impulse end to 
+end AI pipeline usage and 
+enterprise features utilisation. 
+PLO1 
+2 Range of conflicting 
+requirements 
+✔ The system must handle different 
+number of layer architecture, 
+dataset sizes, model sizes, resource 
+computations in order to design an 
+efficient architecture and solution. 
+Find best solution with least 
+possible latency without 
+significantly sacrificing data 
+accuracy. 
+PLO2 
+3 Depth of analysis 
+required 
+✔ Requires analysis of dataset, 
+processing, performance and 
+effectiveness of AI models in terms 
+of in terms of accuracy, efficiency, 
+precision, recall, F1 scores, 
+confusion matrix. And in terms of 
+resource utilization like Flash 
+memory, RAM usage, Inference 
+latency, Model accuracy.  
+PLO2 
+4 Infrequently encountered 
+issues involved 
+✗ 
+  
+5 Beyond codes/standards 
+of practice 
+✗  
+ 
+6 Diverse groups of 
+stakeholders with widely 
+varying needs involved 
+✗ This task is designed for 
+engineering students and does not 
+involve external stakeholders with 
+varying requirements. 
+ 
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+7/10 
+ 
+7 Interdependence (high-
+level problems including 
+many component 
+parts/sub-problems) 
+✔ Students need to manage multiple 
+tasks including data handling, 
+preprocessing, modelling, 
+performance analysis, optimisation 
+and deployment techniques, 
+utilsation of ML and edge 
+platforms and integrating in one 
+unit solution for predictive 
+maintenance system. 
+PLO3 
+8 Have significant 
+consequences in a range 
+of contexts 
+✗ The problem is contained within a 
+lab environment/ simulation-based 
+solution without real-world 
+consequences in diverse contexts. 
+ 
+9 Judgement (Require 
+judgement in decision 
+making) 
+✔ Students must decide on efficient 
+coding, design and analyses 
+approaches for designing most 
+efficient AI model based solution 
+that requires careful judgment. 
+PLO3 
+Table 1: Complex engineering problem characteristics 
+  
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+8/10 
+ 
+Assessment Rubric Matrix: 
+ 
+PLO 1. Engineering Knowledge: An ability to apply knowledge of mathematics, science, engineering fundamentals and an engineering 
+specialization to the solution of complex engineering problems. 
+ 
+ 
+PLO 1.  Engineering Knowledge  
+(20%) 
+ 
+Criteria 
+LEVEL 
+1 2 3 4 5 
+Very Poor Poor Good Very Good Excellent 
+1. Introduction to 
+Problem 
+identification and its 
+solution/ mitigation 
+(10%) 
+• Problem is not clear  
+ 
+• Problem understanding 
+is ok but mitigation not 
+appropriate 
+• Do not contain 
+theoretical background. 
+• No Diagrams 
+• Problem and mitigation 
+are clear 
+• Does not contain 
+sufficient theoretical 
+background. 
+• Diagrams are 
+incomplete. 
+• Problem and mitigation 
+are well sketched 
+• Contains theoretical 
+background. 
+• Diagrams are not in 
+good order. 
+• Problem and its 
+mitigation reflects the 
+real state 
+• Contains theoretical 
+background. 
+• Diagrams are in good 
+order. 
+2. Working Principle 
+(10%) 
+• Does not exist • Poorly defined  
+• Explanation of terms is 
+missing.  
+• Basic working principle 
+defined 
+• Working principle 
+defined with complete 
+details 
+• Working principle 
+defined with complete 
+details 
+• With proper illustrations  
+ 
+PLO 2. Problem Analysis: An ability to identify, formulate, and analyze complex engineering problems reaching substantiated conclusions 
+using first principles of mathematics, natural sciences and engineering sciences. 
+ 
+ 
+PLO 2. Problem Analysis 
+ (40%) 
+ 
+Criteria 
+LEVEL 
+1 2 3 4 5 
+Very Poor Poor Good Very Good Excellent 
+1. Testing & Analysis 
+(20%) 
+• No testing and analysis • Basic testing is 
+performed.  
+• Student unable to 
+calibrate/ process  
+blocks/ codes in edge 
+impulse/ colab. 
+• Test results given 
+• Data gathered in proper 
+format 
+• Student able to process 
+blocks but process code 
+with major errors. 
+• Test & Data analysis 
+performed  
+• Student able to process 
+blocks but process code 
+with minor errors. 
+• Students able to  
+process blocks and 
+carefully process / 
+integrate code 
+2. Results/Understandin
+g/Interpretation and 
+conclusion (20%) 
+• Result is poor and not 
+the same with theory 
+• Results are not 
+discussed with: 
+• Results are not fully in 
+accordance with the 
+theory 
+• Results are in 
+accordance with the 
+theory, presented and 
+• Results are in 
+accordance with the 
+theory, presented and 
+• Results are in 
+accordance with the 
+theory and are 
+creatively presented and 
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+9/10 
+ 
+Appropriate theory, 
+Poor analytically and 
+critically manners 
+• Conclusions are very 
+poor and 
+recommendation are: 
+Irrelevant 
+• Results are discussed 
+with: Appropriate 
+theory, Some 
+comparison with similar 
+work done, Less 
+analytically and 
+critically manners 
+• Conclusions are made 
+in accordance to 
+analysis of result and: 
+Fulfils some of the 
+objectives 
+elaborated in orderly 
+manner 
+• Results are discussed 
+with: Appropriate 
+theory, Comparison 
+with similar work done, 
+Analytically and 
+critically manners, In 
+orderly manner 
+• Conclusions are made 
+in accordance to 
+analysis of result and: 
+Fulfils all the objectives 
+elaborated in a precise 
+and orderly manner 
+• Results are analysed 
+with: Appropriate 
+theory, Comparison 
+with similar work done, 
+Analytically and 
+critically manners, In a 
+precise and orderly 
+manner 
+• Conclusion are made 
+accordance to analysis 
+of result and:  Fulfils all 
+the objectives, Consist 
+of findings that 
+contribute to others, 
+Future works are 
+discussed in brief. 
+elaborated in a precise 
+and orderly manner 
+• Results are analysed 
+with: Appropriate 
+theory, Comparison 
+with similar work done, 
+High level of 
+analytically and 
+critically manners, In a 
+precise and orderly 
+manner 
+• Conclusions are made 
+in accordance to 
+analysis of result and: 
+Fulfils all the 
+objectives, Consist of 
+findings that contribute 
+to others, Detail 
+recommendation of 
+future work to be done 
+ 
+PLO 3. Design / Development of Solutions:  An ability to design solutions for complex engineering problems and design systems, 
+components or processes that meet specified needs with appropriate consideration for public health and safety, cultural, soci etal, and 
+environmental considerations. 
+ 
+PLO 3. Design / Development of 
+Solution 
+(40%)  
+ 
+Criteria 
+LEVEL 
+1 2 3 4 5 
+Very Poor Poor Good Very Good Excellent 
+1. Design Implementation 
+& Completion (10%) 
+• Tools and Techniques 
+are not clear 
+• Tools and Techniques 
+are poorly used 
+• Tools and techniques 
+are used in a non-
+appropriate way 
+• Tools and techniques 
+are used 
+• Tools and techniques 
+are applied in a proper 
+way 
+• Develop model/ code on 
+their own. 
+2. Coding/Code Structure 
+(10%) 
+• Does not exist • Code exists without 
+matching specs 
+• No comments 
+• No usage and copyright 
+specifications given  
+• Code structure exists  
+• No comments 
+• No usage and copyright 
+specifications given 
+• Code structure exists  
+• With adequate required 
+specifications 
+• No usage and copyright 
+specifications given 
+• Code structure exists 
+with significantly 
+matching specs 
+• With comments 
+• With usage and 
+copyright specifications 
+given 
+April, 2026 [COMPLEX ENGINEERING PROBLEM-22ES- DR. ATTIYA BAQAI] 
+ 
+10/10 
+ 
+3. Complexity (10%) • Does not know about 
+basic theory regarding 
+CEP. 
+ 
+• Does not know about 
+basic theory regarding 
+CEP. 
+• Knows about basic 
+theory regarding CEP 
+without identifying 
+such problems. 
+• Knows about basic 
+theory regarding CEP 
+and identify such 
+problems. 
+ 
+• Demonstrate ability to 
+solve CEP.  
+4. Impulse design & 
+blocks (10)% 
+• Data and explanations 
+are incomplete and 
+unjustified. 
+• design is not attached or 
+contains major errors or 
+is unacceptable. 
+• design is not neat and 
+incomplete titles, 
+inaccurate units and 
+contains major errors. 
+• Schematic design is not 
+neat and incomplete 
+titles, inaccurate units 
+and contains minor 
+errors. 
+• Data and explanations 
+are complete and 
+justified. 
+• design is not neat but 
+includes complete titles 
+and accurate units. 
+• Data and explanations 
+are complete and 
+justified. 
+• design is neat and 
+includes complete titles 
+and accurate units. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

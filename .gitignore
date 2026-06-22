@@ -1,0 +1,8 @@
+*.zip
+*.rar
+*.mat
+__pycache__/
+*.pyc
+venv/
+.env
+CEP REPORT IMAGES/

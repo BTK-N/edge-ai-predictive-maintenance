@@ -1,0 +1,204 @@
+ 
+DEPARTMENT OF ELECTRONIC ENGINEERING
+MEHRAN UNIVERSITY OF ENGINEERING AND
+TECHNOLOGY, JAMSHORO
+ 
+ROLL NO: 22ES050 (SOHAIB AHMED)
+
+ 
+1. OBJECTIVE 
+ 
+Design and evaluate an Edge AI-based predictive maintenance system that classifies machine health conditions using vibration signal data. 
+Students will: 
+Work with real-world time-series dataset 
+Build a full Edge AI pipeline (data → DSP → model → deployment) 
+Use enterprise edition features: AI labelling & Synthetic data generation. 
+Train a custom model externally and import into Edge Impulse 
+Analyze deployment constraints (RAM, Flash, latency, accuracy 
+ 
+2. PROBLEM STATEMENT 
+Industrial machines generate vibration signals that indicate their health condition. You are required to build an AI based Virtual Predictive Maintenance System that classifies machine states into: 
+Normal Operation 
+Misalignment 
+Bearing Fault 
+Imbalance 
+3. DATASET 
+Students must use a public vibration dataset such as: 
+Case Western Reserve University Bearing Dataset 
+Kaggle Vibration / Fault Detection Dataset 
+ 
+Required Format: 
+CSV or .mat time-series format 
+Important Notes: 
+AI labeling must be performed on unlabeled datasets using Edge Impulse AI Labeling tool • Dataset must be converted and structured properly before upload 
+ 
+4. TASK BREAKDOWN 
+Note: All students are hereby notified that their accounts have been created on Edge Impulse using their official student email addresses. You are therefore required to use the “Enterprise Edition” for solving and creating your CEP Assignment impulse.  
+ 
+ TASK 1: Data Upload (Edge Impulse) Upload dataset into Edge Impulse: 
+Create project 
+Upload CSV files ✔ Label data into 4 classes Required: 
+Proper labeling 
+Balanced dataset 
+
+
+
+TASK 2: AI Labeling 
+Apply Edge Impulse AI-assisted labeling tools 
+Label unlabelled datasets into 4 classes 
+Manually verify AI-generated labels 
+Ensure dataset balance across all classes 
+ 
+
+
+
+
+TASK 3: Synthetic Data Generation (Data Augmentation) 
+Students must use Edge Impulse time-series augmentation tools: 
+Add noise / jitter 
+Scaling and time shifting 
+Generate synthetic variations of vibration signals 
+ 
+
+
+
+TASK 4: Create Impulse (DSP Configuration) 
+Use the built-in DSP blocks: 
+MFCC (Mel-Frequency Cepstral Coefficients) 
+Or  
+MFE (Mel-Frequency Energy) 
+These blocks internally handle: 
+Frequency transformation 
+Energy extraction 
+Feature compression 
+
+TASK 5: Feature Export 
+Export processed dataset from Edge Impulse: 
+Training features 
+Labels 
+This will be used for custom model training. 
+ 
+
+
+
+
+TASK 6: Custom Model Development (External - Colab) 
+Students must build their own model: 
+Model Requirements: 
+Fully connected or small CNN 
+≤ 300 KB before quantization 
+Compatible with edge deployment 
+Example architecture:
+ 
+Dense(64) → ReLU   
+Dense(32) → ReLU   
+Dense(4) → Softmax 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ TASK 7: Model Conversion Convert model to Edge-compatible format: 
+Required: 
+TensorFlow Lite (.tflite) 
+FULL INT8 quantization 
+ 
+
+
+
+ TASK 8: Model Import (BYOM) 
+Import model into Edge Impulse: 
+Must configure: 
+Input type: Time series 
+Output type: Classification 
+Labels: 4 classes 
+ 
+ 
+
+
+TASK 9: Deployment Analysis (Enterprise Feature) 
+Evaluate model using Edge Impulse deployment tools: 
+Students must analyze: 
+Metrics: 
+Flash memory usage 
+RAM usage 
+Inference latency 
+Model accuracy 
+
+
+
+TASK 10: Comparative Study Compare: 
+ 
+
+
+
+ 5. DELIVERABLES 
+Students must submit all the required files on MS Teams: 
+1. Dataset Report 
+Source 
+Description 
+Preprocessing steps 
+DSP Configuration Screenshot 
+Custom Model Code (Colab) 
+.tflite Model File 
+Edge Impulse Project Link 
+ 6. Performance Report 
+Include: 
+Accuracy 
+Latency 
+RAM usage 
+Observations 
+ 
+ 6. LEARNING OUTCOMES 
+After completing this assignment, students will understand: 
+Full Edge AI pipeline 
+Time-series signal processing 
+Model compression and quantization 
+Deployment constraints on edge platforms 
+Real-world predictive maintenance systems 
+ 
+ 7. IMPORTANT RULES 
+No pre-trained models allowed 
+No image-based datasets 
+Must use INT8 quantized model for import 
+Model must be custom-built 
+ 
+ 8. BONUS (EXTRA CREDIT) 
+Students will get bonus marks if they: 
+Reduce model size below 50 KB 
+Achieve latency < 30 ms 
+Improve accuracy above baseline Edge Impulse model 
+Try multiple DSP configurations 
+ 
+ 
+
+Table 1: Complex engineering problem characteristics 
+ 	 
+
+Assessment Rubric Matrix: 
+ 
+PLO 1. Engineering Knowledge: An ability to apply knowledge of mathematics, science, engineering fundamentals and an engineering specialization to the solution of complex engineering problems. 
+ 
+ 
+ 
+PLO 2. Problem Analysis: An ability to identify, formulate, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences and engineering sciences. 
+ 
+ 
+ 
+PLO 3. Design / Development of Solutions: An ability to design solutions for complex engineering problems and design systems, components or processes that meet specified needs with appropriate consideration for public health and safety, cultural, societal, and environmental considerations. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
